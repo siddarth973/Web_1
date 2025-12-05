@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #333;
+}
+
+body.dark {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+header {
+    background: #2c3e50;
+    color: #fff;
+}
+
+.navbar {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #34495e;
+}
+
+#themeToggle {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+body.dark .card {
+    background: #1e1e1e;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+button {
+    cursor: pointer;
+}
+
+#showMessageBtn {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.hidden {
+    display: none;
+    margin-top: 0.8rem;
+    font-weight: bold;
+}
+
+.biodata-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.biodata-table th,
+.biodata-table td {
+    border: 1px solid #ccc;
+    padding: 0.6rem;
+    text-align: left;
+}
+
+.biodata-table th {
+    width: 30%;
+    background: #ecf0f1;
+}
+
+.declaration {
+    margin-top: 1.5rem;
+    font-style: italic;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    background: #ecf0f1;
+}
+
+body.dark footer {
+    background: #1e1e1e;
+}
